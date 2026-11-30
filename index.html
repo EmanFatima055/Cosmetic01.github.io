@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f0e9">
+  <meta name="description" content="SYLQERA — expressive makeup, beautiful textures and colour for every version of you.">
+  <title>SYLQERA — Beauty, Beyond Ordinary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.pexels.com">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement"><span>COMPLIMENTARY DELIVERY ON ORDERS OVER PKR 5,000</span><span class="announcement-mid">MAKEUP FOR YOUR KIND OF BEAUTIFUL</span><span>PAKISTAN · PKR</span></div>
+  <header class="site-header" id="top">
+    <button class="icon-btn menu-toggle" id="menu-toggle" aria-label="Open menu"><span></span><span></span></button>
+    <a class="brand" href="#top" aria-label="SYLQERA home">SYLQERA<span>BEAUTY, BEYOND ORDINARY</span></a>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="#shop">SHOP ALL</a><a href="#shop" data-nav-filter="Face">FACE</a><a href="#shop" data-nav-filter="Lips">LIPS</a><a href="#shop" data-nav-filter="Eyes">EYES</a><a href="#the-edit">THE EDIT</a><a href="#story">OUR STORY</a>
+    </nav>
+    <div class="header-actions"><button class="icon-btn" id="search-open" aria-label="Search">⌕</button><button class="bag-button" id="bag-open">BAG <span id="bag-count">0</span></button></div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="SYLQERA beauty collection">
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> THE SYLQERA BEAUTY EDIT</div>
+        <h1>Makeup for<br>real <em>moments.</em></h1>
+        <p>Colour that speaks. Textures that feel like you. A little beauty ritual, made entirely your own.</p>
+        <a class="button button-dark" href="#shop">DISCOVER THE COLLECTION <b>↗</b></a>
+        <div class="hero-foot"><span id="hero-counter">01 — 04</span><span class="hero-line"></span><span>THE ART OF EVERYDAY BEAUTY</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-wash"></div>
+        <div class="hero-main-image"><img id="hero-main" src="https://images.pexels.com/photos/7514869/pexels-photo-7514869.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Woman applying makeup with a brush"></div>
+        <div class="hero-detail-image"><img id="hero-detail" src="https://images.pexels.com/photos/9606834/pexels-photo-9606834.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Woman applying lipstick"></div>
+        <div class="hero-stamp">S<span>✳</span></div>
+        <div class="hero-note"><small>THE NEW</small><strong>GLOW<br>ROUTINE</strong><span>MADE TO BE YOURS</span></div>
+        <div class="hero-controls"><button class="hero-dot active" data-hero="0" aria-label="Show slide 1"></button><button class="hero-dot" data-hero="1" aria-label="Show slide 2"></button><button class="hero-dot" data-hero="2" aria-label="Show slide 3"></button><button class="hero-dot" data-hero="3" aria-label="Show slide 4"></button></div>
+        <span class="hero-caption">BEAUTY, IN YOUR OWN LIGHT</span>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div>MAKEUP FOR REAL PEOPLE ✳ COLOUR YOUR WAY ✳ YOUR BEAUTY, YOUR RULES ✳ MAKEUP FOR REAL PEOPLE ✳ COLOUR YOUR WAY ✳ YOUR BEAUTY, YOUR RULES ✳</div></div>
+
+    <section class="section shop-section" id="shop">
+      <div class="section-heading reveal"><div><span class="eyebrow">01 — THE COLLECTION</span><h2>Meet your new <em>favourites.</em></h2><p>The pieces you reach for. The shades you fall for.</p></div><span class="heading-side-note">MADE TO BE WORN.<br>MADE TO BE YOURS.</span></div>
+      <div class="shop-toolbar"><div class="filter-tabs" role="group" aria-label="Filter products"><button class="filter-btn active" data-filter="all">ALL MAKEUP <span>12</span></button><button class="filter-btn" data-filter="Face">FACE</button><button class="filter-btn" data-filter="Lips">LIPS</button><button class="filter-btn" data-filter="Eyes">EYES</button></div><div class="shop-tools"><label class="sort-label" for="product-sort">SORT BY</label><select id="product-sort" aria-label="Sort products"><option value="featured">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="rating">Top rated</option></select></div><span class="shop-tip">TAP A PRODUCT TO EXPLORE ITS SHADES ↗</span></div><div class="collection-shortcuts" role="group" aria-label="Featured collections"><button class="collection-chip active" data-collection="all">ALL PRODUCTS</button><button class="collection-chip" data-collection="bestsellers">BEST SELLERS ✦</button><button class="collection-chip" data-collection="new">NEW ARRIVALS ↗</button></div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <div class="shop-bottom"><span>YOUR BEAUTY, YOUR RULES.</span><a href="#the-edit">DISCOVER THE SYLQERA EDIT ↗</a></div>
+    </section>
+
+    <section class="editorial section" id="the-edit">
+      <div class="editorial-image reveal"><img src="https://images.pexels.com/photos/8387380/pexels-photo-8387380.jpeg?auto=compress&cs=tinysrgb&w=1300" alt="Woman creating her makeup look with brushes"><div class="editorial-image-tag">THE ART OF<br><em>YOURSELF</em></div><span class="image-index">SYLQERA / 001</span></div>
+      <div class="editorial-copy reveal"><span class="eyebrow">02 — THE PERFECT PAIRING</span><h2>A little more<br>to <em>love.</em></h2><p>Meet the combinations that just make sense. Curated makeup pairings for a beautifully effortless look — from the first touch of base to the final glossy detail.</p>
+        <div class="pairing"><div><b>THE LIP DUO</b><small>Lip colour + glossy finish</small></div><strong>FROM PKR 2,900</strong></div>
+        <div class="pairing"><div><b>THE COMPLEXION PAIR</b><small>Base + a touch of glow</small></div><strong>FROM PKR 4,500</strong></div>
+        <a class="text-link" href="#shop">SHOP THE EDIT <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="section category-section">
+      <div class="section-heading reveal"><div><span class="eyebrow">03 — FIND YOUR FEELING</span><h2>Your look, your <em>language.</em></h2></div><p>From barely-there to all-eyes-on-you.</p></div>
+      <div class="category-grid">
+        <a class="category-card reveal" href="#shop" data-category-link="Face"><img src="https://images.pexels.com/photos/9218724/pexels-photo-9218724.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Woman applying face makeup with a brush"><span>01 / FACE</span><strong>THE PERFECT<br>CANVAS</strong><i>EXPLORE ↗</i></a>
+        <a class="category-card reveal" href="#shop" data-category-link="Lips"><img src="https://images.pexels.com/photos/7290085/pexels-photo-7290085.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Woman applying lipstick"><span>02 / LIPS</span><strong>MAKE A<br>STATEMENT</strong><i>EXPLORE ↗</i></a>
+        <a class="category-card reveal" href="#shop" data-category-link="Eyes"><img src="https://images.pexels.com/photos/6648491/pexels-photo-6648491.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Close-up makeup application with a brush"><span>03 / EYES</span><strong>ALL EYES<br>ON YOU</strong><i>EXPLORE ↗</i></a>
+      </div>
+    </section>
+
+    <section class="section reveal reveal-section before-after-section">
+      <div class="ba-copy"><span class="eyebrow">04 — THE BEAUTY REVEAL</span><h2>See the glow.<br><em>Feel the you.</em></h2><p>A little definition. A touch of colour. The difference is in the details — and still completely you.</p><a class="text-link" href="#shop">FIND YOUR MAKEUP <span>↗</span></a><div class="ba-control"><span>SOFT GLOW</span><input id="ba-range" type="range" min="0" max="100" value="50" aria-label="Move to compare makeup looks"><span>FULL GLAM</span></div></div>
+      <div class="ba-frame" id="ba-frame"><img class="ba-base" src="https://images.pexels.com/photos/7514869/pexels-photo-7514869.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Soft makeup look"><div class="ba-overlay" id="ba-overlay"><img src="https://images.pexels.com/photos/9606834/pexels-photo-9606834.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Lipstick makeup application look"></div><span class="ba-tag ba-left">SOFT GLOW</span><span class="ba-tag ba-right">FULL GLAM</span><span class="ba-divider" id="ba-divider"></span></div>
+    </section>
+
+    <section class="section ritual-section">
+      <div class="ritual-heading reveal"><span class="eyebrow">05 — THE FIVE-MINUTE RITUAL</span><h2>Ready, set, <em>radiate.</em></h2><p>Tap through the little steps that bring your look together.</p></div>
+      <div class="ritual-layout"><div class="ritual-photo reveal"><img id="ritual-photo" src="https://images.pexels.com/photos/7514869/pexels-photo-7514869.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="Makeup application step"><span id="ritual-number">01 / 04</span></div><div class="ritual-steps">
+        <button class="ritual-step active" data-ritual="0"><span>01</span><div><b>EVEN THE CANVAS</b><small>Build a fresh, comfortable base.</small></div><i>↗</i></button>
+        <button class="ritual-step" data-ritual="1"><span>02</span><div><b>ADD A LITTLE COLOUR</b><small>Bring a soft flush to your cheeks.</small></div><i>↗</i></button>
+        <button class="ritual-step" data-ritual="2"><span>03</span><div><b>DEFINE YOUR EYES</b><small>Let your eyes do the talking.</small></div><i>↗</i></button>
+        <button class="ritual-step" data-ritual="3"><span>04</span><div><b>FINISH WITH A POUT</b><small>Your favourite shade, your signature.</small></div><i>↗</i></button>
+      </div></div>
+    </section>
+
+    <section class="story-section section" id="story"><div class="story-image reveal"><img src="https://images.pexels.com/photos/8387380/pexels-photo-8387380.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Woman applying makeup in a beauty editorial"><span>THE SYLQERA POINT OF VIEW</span></div><div class="story-copy reveal"><span class="eyebrow">06 — OUR LITTLE PROMISE</span><h2>Never hide<br>your <em>beautiful.</em></h2><blockquote>“The best makeup doesn't change who you are. It lets you show up as every version of yourself.”</blockquote><p>SYLQERA is a celebration of individuality — expressive colour, wearable textures and beauty without a rulebook.</p><a class="text-link" href="#shop">GET TO KNOW THE COLLECTION <span>↗</span></a></div></section>
+
+    <section class="section reviews-section" id="reviews"><div class="section-heading reveal"><div><span class="eyebrow">07 — NOTES FROM YOU</span><h2>Beauty looks good<br>on <em>everyone.</em></h2></div><div class="rating-overview"><b>4.9</b><span>★★★★★<small>COMMUNITY LOVE</small></span></div></div><div class="review-window"><div class="review-track" id="review-track"><article class="review-card"><span>★★★★★</span><p>“A beautiful everyday shade. The texture feels lovely and the colour is just right.”</p><b>AYESHA K.</b><small>VELVET MATTE LIPSTICK</small></article><article class="review-card"><span>★★★★★</span><p>“Blends so easily and gives the softest flush. It has become my everyday favourite.”</p><b>MAHAM R.</b><small>PETAL CREAM BLUSH</small></article><article class="review-card"><span>★★★★★</span><p>“Love the natural-looking finish. It makes getting ready feel effortless.”</p><b>ZARA S.</b><small>SECOND SKIN FOUNDATION</small></article></div></div><div class="review-controls"><button id="review-prev" aria-label="Previous review">←</button><span id="review-page">01 — 03</span><button id="review-next" aria-label="Next review">→</button><button class="review-write" id="review-open">SHARE YOUR EXPERIENCE ↗</button></div></section>
+
+    <section class="newsletter-section"><div class="newsletter-title"><span class="eyebrow">A NOTE FROM SYLQERA</span><h2>A little beauty<br>in your <em>inbox.</em></h2></div><form id="newsletter-form" class="newsletter-form"><label for="newsletter-email">Beauty notes, new drops & little surprises.</label><div><input id="newsletter-email" type="email" placeholder="Your email address" required><button type="submit">JOIN THE LIST ↗</button></div><small>By joining, you agree to receive occasional beauty updates.</small></form></section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-main"><div class="footer-brand"><a class="brand" href="#top">SYLQERA<span>BEAUTY, BEYOND ORDINARY</span></a><p>Make room for your kind of beautiful. Discover expressive colour, effortless textures and makeup made for every version of you.</p><div class="social-caption">FOLLOW THE SYLQERA WORLD</div><div class="socials"><a href="https://www.instagram.com/" target="_blank" rel="noopener">IG</a><a href="https://www.facebook.com/" target="_blank" rel="noopener">FB</a><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TK</a><a href="https://www.pinterest.com/" target="_blank" rel="noopener">PI</a></div></div><div class="footer-col"><b>EXPLORE</b><a href="#shop">Shop all makeup</a><a href="#shop" data-footer-filter="Face">Face collection</a><a href="#shop" data-footer-filter="Lips">Lip collection</a><a href="#shop" data-footer-filter="Eyes">Eye collection</a><a href="#the-edit">The beauty edit</a></div><div class="footer-col"><b>HELP & INFORMATION</b><a href="#story">About SYLQERA</a><a href="#reviews">Customer notes</a><a href="#delivery">Delivery & payment</a><a href="mailto:hello@sylqera.com">Contact us</a></div><div class="footer-col footer-contact"><b>LET'S TALK BEAUTY</b><p>Questions about a shade or an order?</p><a id="footer-whatsapp" href="https://wa.me/?text=Hello%20SYLQERA" target="_blank" rel="noopener">CHAT ON WHATSAPP ↗</a><small>Pakistan · PKR</small></div></div><div class="footer-service" id="delivery"><span>✦ CASH ON DELIVERY</span><span>✦ ORDER ENQUIRIES ON WHATSAPP</span><span>✦ BEAUTY, MADE PERSONAL</span></div><div class="footer-bottom"><span>© 2026 SYLQERA BEAUTY. ALL RIGHTS RESERVED.</span><span>MADE WITH A LITTLE EXTRA LOVE</span><span>PAKISTAN · PKR</span></div></footer>
+
+  <div class="backdrop" id="backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping bag" aria-hidden="true"><div class="drawer-head"><div><small>YOUR SELECTION</small><h2>Your bag <em>♡</em></h2></div><button class="close-btn" id="cart-close" aria-label="Close bag">×</button></div><div class="cart-items" id="cart-items"><p class="empty-cart">Your bag is waiting for something beautiful.</p></div><div class="drawer-foot"><div class="subtotal"><span>SUBTOTAL</span><b id="cart-subtotal">PKR 0</b></div><div class="shipping-progress"><div class="shipping-progress-copy" id="shipping-progress-copy">Add PKR 5,000 to unlock complimentary delivery.</div><div class="shipping-track"><span id="shipping-progress-fill"></span></div></div><small>Delivery charges will be confirmed by our team.</small><button class="button button-dark full-button" id="checkout-open">CHECKOUT ↗</button><span class="cod-note">CASH ON DELIVERY AVAILABLE</span></div></aside>
+
+  <div class="modal-layer" id="product-modal" role="dialog" aria-modal="true" aria-label="Product details"><div class="modal-card product-modal-card"><button class="close-btn modal-close" data-close-modal aria-label="Close product details">×</button><div id="product-modal-content"></div></div></div>
+  <div class="modal-layer" id="checkout-modal" role="dialog" aria-modal="true" aria-label="Cash on delivery checkout"><div class="modal-card form-modal"><button class="close-btn modal-close" data-close-modal aria-label="Close checkout">×</button><small class="eyebrow">PAY WHEN IT ARRIVES</small><h2>Almost <em>yours.</em></h2><p>Complete your details and continue to WhatsApp to confirm your cash-on-delivery order.</p><div class="checkout-total"><span>ORDER SUBTOTAL</span><b id="checkout-total">PKR 0</b></div><form id="checkout-form"><label>FULL NAME<input name="name" autocomplete="name" required></label><label>PHONE NUMBER<input name="phone" type="tel" autocomplete="tel" placeholder="03XX XXXXXXX" required></label><label>DELIVERY ADDRESS<textarea name="address" autocomplete="street-address" required></textarea></label><label>ORDER NOTES <span>(OPTIONAL)</span><textarea name="notes"></textarea></label><div class="cod-box"><b>✓ CASH ON DELIVERY</b><small>Pay in cash when your order arrives at your doorstep.</small></div><button class="button button-dark full-button" type="submit">CONFIRM COD ORDER ON WHATSAPP ↗</button></form></div></div>
+  <div class="modal-layer" id="review-modal" role="dialog" aria-modal="true" aria-label="Write a review"><div class="modal-card form-modal"><button class="close-btn modal-close" data-close-modal aria-label="Close review form">×</button><small class="eyebrow">YOUR WORDS MATTER</small><h2>Leave a <em>love note.</em></h2><form id="review-form"><label>YOUR NAME<input name="name" required></label><label>PRODUCT<select name="product" id="review-product"></select></label><label>RATING<select name="rating"><option value="5">★★★★★ — Loved it</option><option value="4">★★★★☆ — Really good</option><option value="3">★★★☆☆ — It's nice</option></select></label><label>YOUR REVIEW<textarea name="comment" required></textarea></label><button class="button button-dark full-button" type="submit">SUBMIT REVIEW ↗</button></form><small class="form-note">Demo reviews are saved in this browser only. A live store backend is needed for public verified reviews.</small></div></div>
+  <div class="search-panel" id="search-panel" aria-hidden="true"><button class="close-btn" id="search-close" aria-label="Close search">×</button><small class="eyebrow">FIND YOUR NEXT FAVOURITE</small><input id="search-input" type="search" placeholder="Search lipstick, blush, mascara..." autocomplete="off"><span>TYPE TO FILTER THE COLLECTION</span><div id="search-results" class="search-results"></div></div>
+  <a class="whatsapp-float" href="https://wa.me/?text=Hello%20SYLQERA%2C%20I%20have%20a%20question%20about%20your%20makeup%20collection." target="_blank" rel="noopener" aria-label="Chat with SYLQERA on WhatsApp">☏ <span>CHAT WITH US</span></a>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
